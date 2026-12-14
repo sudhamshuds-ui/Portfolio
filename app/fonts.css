@@ -1,0 +1,58 @@
+/*
+ * Klim Type Foundry — Test Signifier & Test Söhne drop-in configuration.
+ *
+ * Place your local webfont files inside `public/fonts/` and uncomment the
+ * @font-face declarations below. Until those files are added, the site falls
+ * back gracefully to Newsreader Variable (editorial serif) + Geist Sans + Geist Mono
+ * with zero 404 requests or layout shift.
+ */
+
+/*
+@font-face {
+  font-family: "Test Signifier";
+  src: url("/fonts/TestSignifier-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Signifier";
+  src: url("/fonts/TestSignifier-LightItalic.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Signifier";
+  src: url("/fonts/TestSignifier-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Signifier";
+  src: url("/fonts/TestSignifier-RegularItalic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Sohne";
+  src: url("/fonts/TestSohne-Buch.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Test Sohne";
+  src: url("/fonts/TestSohne-Kraftig.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+*/
