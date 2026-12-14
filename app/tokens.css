@@ -1,0 +1,65 @@
+:root {
+  /* Claire-inspired warm stone paper surface system (harmonized with Artifact-canvas #f5f4f1) */
+  --bg: #f4f3f2;
+  --bg-elevated: #faf9f8;
+  --surface: #ffffff;
+  --surface-subtle: #ebe9e6;
+  --surface-hover: #e5e2de;
+  --stage-dark: #141515;
+  --stage-dark-2: #1c1d1d;
+
+  /* Disciplined ink scale */
+  --ink: #171717;
+  --ink-2: #575450;
+  --ink-3: #8a8680;
+  --ink-4: #b5b1aa;
+  --ink-on-dark: #f4f3f2;
+  --ink-on-dark-2: #a4a19b;
+  --ink-on-dark-3: #6c6a66;
+
+  /* Structural hairlines */
+  --hairline: rgba(23, 23, 23, 0.08);
+  --hairline-strong: rgba(23, 23, 23, 0.15);
+  --hairline-dark: rgba(244, 243, 242, 0.1);
+  --hairline-dark-strong: rgba(244, 243, 242, 0.18);
+
+  /* Single restrained editorial accent (warm terracotta-vermilion) */
+  --accent: #c85a32;
+  --accent-soft: rgba(200, 90, 50, 0.1);
+
+  /* Subtle elevation shadows */
+  --shadow-frame:
+    0 0 0 1px rgba(23, 23, 23, 0.06),
+    0 1px 2px rgba(23, 23, 23, 0.03),
+    0 14px 36px -14px rgba(23, 23, 23, 0.09);
+  --shadow-float:
+    0 0 0 1px rgba(23, 23, 23, 0.08),
+    0 2px 6px rgba(23, 23, 23, 0.05),
+    0 20px 44px -12px rgba(23, 23, 23, 0.16);
+  --shadow-dark-frame:
+    0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 16px 40px -16px rgba(0, 0, 0, 0.35);
+
+  /* Typography */
+  --font-serif: "Test Signifier", "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Test Sohne", var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Emil Kowalski motion curve tokens (shared with Artifact-canvas) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --dur-press: 150ms;
+  --dur-ui: 200ms;
+  --dur-sheet: 280ms;
+  --dur-reveal: 540ms;
+
+  /* Layout geometry */
+  --container-max: 1120px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+}
